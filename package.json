@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
+  "scripts": {
+    "predeploy": "npx run-claude-artifact build vinyasa-app.jsx",
+    "deploy": "gh-pages -d ./"
+  }
+}
