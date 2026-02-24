@@ -1,35 +1,35 @@
 # VoiceOver Vinyasa
 
-```prompt Sonnet 4.6
-Create a web page that guides a user through an intermediate 40 minute vinyasa flow. Include free use photos of the poses and narration of the flow with announcements audible via voiceover or other screen readers and show the name of the pose rendered in sanskrit. The user should be able to select from a few different flows based on their mood, target muscles, or an auto-selected routine based on a text input of how they are feeling. Flow recommendations should be improved based on aggregate feedback as well as personal feedback. Include a test suite. Please go ahead and deploy for testing.
+Prompt via Sonnet 4.6:
 
-vinyasa-app.jsx
-https://claude.ai/public/artifacts/c5f5b6b4-524a-412c-8066-dfafb89f76c9
-```
+> Create a web page that guides a user through an intermediate 40 minute vinyasa flow. Include free use photos of the poses and narration of the flow with announcements audible via voiceover or other screen readers and show the name of the pose rendered in sanskrit. The user should be able to select from a few different flows based on their mood, target muscles, or an auto-selected routine based on a text input of how they are feeling. Flow recommendations should be improved based on aggregate feedback as well as personal feedback. Include a test suite. Please go ahead and deploy for testing.
+>
+> [vinyasa-app.jsx](https://claude.ai/public/artifacts/c5f5b6b4-524a-412c-8066-dfafb89f76c9)
 
-Use with VoiceOver.  To turn on/off use `cmd`+`f5` on a Mac or
-triple-click the home/side button on iOS after enabling the gesture in Settings > Accessibility > Accessibility Shortcut > VoiceOver.
+# How to
+
+Use with VoiceOver.  To turn on/off use `cmd`+`f5` on a Mac or triple-click the home/side button on iOS after enabling the gesture in Settings > Accessibility > Accessibility Shortcut > VoiceOver.
 
 
-
-dev
+# Dev
 
 ```sh
 npx serve vinyasa-app.jsx
 ```
 
-build
+# Build
+
 ```sh
 npx run-claude-artifact build vinyasa-app.jsx
 ```
 
-Quick artifact run/build via [claudio-silva/claude-artifact-runner](https://github.com/claudio-silva/claude-artifact-runner)
+credit: quick artifact run/build via [claudio-silva/claude-artifact-runner](https://github.com/claudio-silva/claude-artifact-runner)
 
 ---
 
 My thoughts:
 
-Photos are meh. But a fun little spin-up. It helps to select an enhanced/premium voice.  It'd be nice to be able to quickly edit and update – hence the world of AI+ offerings – but more fun to just get this out the door on its own.  A little tanpura and the background and you are all set.
+Photos are meh - but a fun little spin-up. It helps to select an enhanced/premium voice.  It'd be nice to be able to quickly edit and update – hence the world of AI+ offerings – but more fun to just get this out the door on its own.  A little tanpura or a lo-fi playlist and you are off to the races.  First version went awol on speech synthesis and lo-fi loops.
 
 
 ---
